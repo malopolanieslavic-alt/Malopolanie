@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Małopolanie (Mobtel)</title>
+  <style>
+    :root {
+      --bg: #141210;
+      --card: #1f1c19;
+      --border: #4a3b2c;
+      --accent: #f59e0b;
+      --accent-soft: #fde68a;
+      --text: #e7e5e4;
+      --muted: #a8a29e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .lang-links { display: flex; gap: 8px; }
+    .lang-links a {
+      color: var(--accent-soft);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--card);
+    }
+    .lang-links a:hover { border-color: var(--accent); color: #fff; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-size: 1.6rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      color: var(--accent-soft);
+      font-size: 1.12rem;
+      border-bottom: 1px solid #302820;
+      padding-bottom: 4px;
+    }
+    p, li { margin: 8px 0; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    code {
+      background: #141210;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: var(--accent-soft);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <div class="brand">⚔️ MAŁOPOLANIE — Privacy Policy</div>
+      <div class="lang-links">
+        <a href="#en">English</a>
+        <a href="#pl">Polski</a>
+      </div>
+    </nav>
+
+    <article class="card" id="en" lang="en">
+      <h1>Privacy Policy — Małopolanie</h1>
+      <div class="meta">
+        Developer: <strong>Mobtel</strong> &nbsp;|&nbsp;
+        Package: <code>pl.mobtel.malopolanie</code> &nbsp;|&nbsp;
+        Effective date: December 25, 2026
+      </div>
+
+      <p>
+        This Privacy Policy explains how the mobile game <strong>Małopolanie</strong> (package name
+        <code>pl.mobtel.malopolanie</code>), developed and published by <strong>Mobtel</strong>,
+        handles user information.
+      </p>
+
+      <h2>1. Data Collection and Sharing</h2>
+      <p>
+        <strong>Małopolanie is a completely offline game and does not collect, store on external servers,
+        transmit, sell, or share any personal or sensitive user data.</strong>
+      </p>
+      <ul>
+        <li>No user accounts, registration, or login are required.</li>
+        <li>No personal identifiers (name, email, phone number, advertising ID, or location) are collected.</li>
+        <li>No third-party advertising networks, analytics tools, or tracking SDKs are integrated into the app.</li>
+        <li>No internet connection is required or used by the game during gameplay.</li>
+      </ul>
+
+      <h2>2. Local Data Storage on Your Device</h2>
+      <p>
+        To provide core gameplay functionality, the app stores only non-personal game progress locally on your
+        device using standard Android storage (<code>SharedPreferences</code>):
+      </p>
+      <ul>
+        <li>Saved game slots (3 local slots),</li>
+        <li>Unlocked campaign mission progress,</li>
+        <li>Selected interface language (English / Polish) and tutorial visibility preference.</li>
+      </ul>
+      <p>
+        This data never leaves your device and is automatically deleted if you clear the app's storage or
+        uninstall the game.
+      </p>
+
+      <h2>3. Children's Privacy</h2>
+      <p>
+        Because <strong>Małopolanie</strong> does not collect any personal data from anyone, it does not knowingly
+        collect personal information from children under the age of 13 (or the applicable age of digital consent
+        in your country).
+      </p>
+
+      <h2>4. Changes to This Privacy Policy</h2>
+      <p>
+        If future updates introduce any features that process data, this Privacy Policy will be updated before
+        such changes take effect, and the new effective date will be posted on this page.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        If you have any questions regarding this Privacy Policy or the game, please contact the developer:<br>
+        <strong>Mobtel</strong><br>
+        Email: <a href="mailto:malopolanie.slavic@gmail.com">malopolanie.slavic@gmail.com</a>
+      </p>
+    </article>
+
+    <article class="card" id="pl" lang="pl">
+      <h1>Polityka Prywatności — Małopolanie</h1>
+      <div class="meta">
+        Wydawca: <strong>Mobtel</strong> &nbsp;|&nbsp;
+        Pakiet: <code>pl.mobtel.malopolanie</code> &nbsp;|&nbsp;
+        Data wejścia w życie: 25 grudnia 2026 r.
+      </div>
+
+      <p>
+        Niniejsza Polityka Prywatności opisuje zasady przetwarzania informacji w grze mobilnej
+        <strong>Małopolanie</strong> (identyfikator pakietu <code>pl.mobtel.malopolanie</code>),
+        stworzonej i wydanej przez <strong>Mobtel</strong>.
+      </p>
+
+      <h2>1. Zbieranie i udostępnianie danych</h2>
+      <p>
+        <strong>Małopolanie to gra działająca w pełni offline — aplikacja nie zbiera, nie przesyła, nie sprzedaje
+        ani nie udostępnia podmiotom trzecim żadnych danych osobowych ani wrażliwych użytkowników.</strong>
+      </p>
+      <ul>
+        <li>Gra nie wymaga zakładania konta ani logowania.</li>
+        <li>Nie gromadzimy żadnych danych identyfikujących użytkownika (imienia, adresu e-mail, lokalizacji ani identyfikatorów reklamowych).</li>
+        <li>W aplikacji nie zintegrowano sieci reklamowych, narzędzi analitycznych ani zewnętrznych bibliotek śledzących (SDK).</li>
+        <li>Podczas rozgrywki gra nie korzysta z połączenia internetowego.</li>
+      </ul>
+
+      <h2>2. Dane zapisywane lokalnie na urządzeniu</h2>
+      <p>
+        Wyłącznie w celu zapewnienia prawidłowego działania gry aplikacja zapisuje lokalnie w pamięci urządzenia
+        (poprzez standardowy mechanizm Android <code>SharedPreferences</code>) nieosobowe dane o stanie rozgrywki:
+      </p>
+      <ul>
+        <li>zapisane stany gry (3 lokalne sloty zapisu),</li>
+        <li>postęp odblokowanych misji kampanii,</li>
+        <li>wybrany język interfejsu (angielski / polski) oraz ustawienie widoczności samouczka.</li>
+      </ul>
+      <p>
+        Dane te nigdy nie opuszczają Twojego urządzenia i są usuwane po wyczyszczeniu danych aplikacji lub
+        odinstalowaniu gry.
+      </p>
+
+      <h2>3. Prywatność dzieci</h2>
+      <p>
+        Ponieważ gra <strong>Małopolanie</strong> nie zbiera żadnych danych osobowych, nie gromadzi również danych
+        osobowych dzieci poniżej 13. roku życia (ani innego wieku określonego przepisami prawa w danym kraju).
+      </p>
+
+      <h2>4. Zmiany w Polityce Prywatności</h2>
+      <p>
+        W przypadku wprowadzenia w przyszłych aktualizacjach funkcji wymagających przetwarzania danych niniejsza
+        Polityka Prywatności zostanie zaktualizowana przed ich wdrożeniem wraz z podaniem nowej daty wejścia w życie.
+      </p>
+
+      <h2>5. Kontakt</h2>
+      <p>
+        W sprawach dotyczących niniejszej Polityki Prywatności lub samej gry prosimy o kontakt z wydawcą:<br>
+        <strong>Mobtel</strong><br>
+        E-mail: <a href="mailto:malopolanie.slavic@gmail.com">malopolanie.slavic@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>© 2026 Mobtel — Małopolanie (pl.mobtel.malopolanie)</footer>
+  </div>
+</body>
+</html>
